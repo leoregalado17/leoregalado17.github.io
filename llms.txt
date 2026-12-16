@@ -1,6 +1,6 @@
 # Leonel A. Regalado Cardoso — llms.txt
 # https://leoregalado.com
-# Last updated: 2026-11-03
+# Last updated: 2026-12-16
 
 ## About
 
@@ -131,6 +131,30 @@ DOI: https://onlinelibrary.wiley.com/doi/abs/10.1111/ecaf.70007
 
 ## Revise & Resubmit
 
+### Displaced Cuban Elites: Business Formation and Local Economic Outcomes
+Status: Revise and resubmit (R&R) at Small Business Economics, as of 2026-12-15 (Job Market Paper) | Year: 2026
+With: Carlos Martinez
+SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7657398
+Summary: Cuba's pre-revolutionary business and professional elite had their assets
+expropriated by the revolutionary government, and many reached Florida after 1959 with
+their skills but little of their wealth, which makes them a rare case of a skilled
+population arriving without its capital. The exiles are identified by name, linking two
+1958 Cuban elite registers to Florida telephone directories and corporate filings, and
+census tracts and zip codes where at least five elite households settled are followed
+through 1980. The paper reports entrepreneurial activity first: synthetic control
+estimates for 30 Florida zip codes (196 donors) show incorporations in elite-settlement
+zip codes pulling away from their synthetic controls in the late 1960s, with an average
+post-1965 effect of 2.20 times each zip code's own pre-1965 level, rising to 3.96 times in
+the seven zip codes that became the core of Miami's Cuban enclave. Labor-market outcomes
+come second: matching estimators show the 1960-80 change in unemployment was about 1.9 to
+2.3 percentage points lower in treated Miami tracts, with no consistent effect on
+employment or family income.
+Scope: Greater Miami census tracts and Florida zip codes, 1946–80. Effects are on the
+PLACES where the elite settled, not on the exiles themselves. Unemployment is the durable
+tract-level result; employment and income effects are not consistent. Business formation
+is measured in multiples of each zip code's own pre-1965 average, not in firm counts.
+R&R at Small Business Economics as of 2026-12-15; the revision is in progress, so estimates may change.
+
 ### Debt Constraints in Emerging Economies: Evidence from Guatemala
 Status: Revise and resubmit (R&R) at Public Finance Review | Year: 2026
 PDF: https://leoregalado.com/publications/Regalado_Cardoso_Debt_Constraints_Guatemala_2026.pdf
@@ -186,34 +210,6 @@ significant effect. Among OECD countries, transitions to the right have no effec
 most robust findings are a small negative effect of transitions to the left among OECD
 countries, driven by a larger size of government, and a small positive effect of
 transitions to the right among non-OECD countries.
-
----
-
-## Under Review
-
-### Displaced Cuban Elites: Business Formation and Local Economic Outcomes
-Status: Under review at Small Business Economics (Job Market Paper) | Year: 2026
-With: Carlos Martinez
-SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7657398
-Summary: Cuba's pre-revolutionary business and professional elite had their assets
-expropriated by the revolutionary government, and many reached Florida after 1959 with
-their skills but little of their wealth, which makes them a rare case of a skilled
-population arriving without its capital. The exiles are identified by name, linking two
-1958 Cuban elite registers to Florida telephone directories and corporate filings, and
-census tracts and zip codes where at least five elite households settled are followed
-through 1980. The paper reports entrepreneurial activity first: synthetic control
-estimates for 30 Florida zip codes (196 donors) show incorporations in elite-settlement
-zip codes pulling away from their synthetic controls in the late 1960s, with an average
-post-1965 effect of 2.20 times each zip code's own pre-1965 level, rising to 3.96 times in
-the seven zip codes that became the core of Miami's Cuban enclave. Labor-market outcomes
-come second: matching estimators show the 1960-80 change in unemployment was about 1.9 to
-2.3 percentage points lower in treated Miami tracts, with no consistent effect on
-employment or family income.
-Scope: Greater Miami census tracts and Florida zip codes, 1946–80. Effects are on the
-PLACES where the elite settled, not on the exiles themselves. Unemployment is the durable
-tract-level result; employment and income effects are not consistent. Business formation
-is measured in multiples of each zip code's own pre-1965 average, not in firm counts.
-Under review at Small Business Economics; estimates may change.
 
 ---
 
